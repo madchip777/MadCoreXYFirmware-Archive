@@ -1,0 +1,19 @@
+<component name="libraryTable">
+  <library name="lib2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Marlin-2.1.3-b3/buildroot/share/cmake/arduino-1.8.19/java/lib/jsse.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Marlin-2.1.3-b3/buildroot/share/cmake/arduino-1.8.19/java/lib/jce.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Marlin-2.1.3-b3/buildroot/share/cmake/arduino-1.8.19/java/lib/rt.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Marlin-2.1.3-b3/buildroot/share/cmake/arduino-1.8.19/java/lib/plugin.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Marlin-2.1.3-b3/buildroot/share/cmake/arduino-1.8.19/java/lib/jfr.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Marlin-2.1.3-b3/buildroot/share/cmake/arduino-1.8.19/java/lib/management-agent.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Marlin-2.1.3-b3/buildroot/share/cmake/arduino-1.8.19/java/lib/deploy.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Marlin-2.1.3-b3/buildroot/share/cmake/arduino-1.8.19/java/lib/jfxswt.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Marlin-2.1.3-b3/buildroot/share/cmake/arduino-1.8.19/java/lib/javaws.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Marlin-2.1.3-b3/buildroot/share/cmake/arduino-1.8.19/java/lib/resources.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Marlin-2.1.3-b3/buildroot/share/cmake/arduino-1.8.19/java/lib/charsets.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

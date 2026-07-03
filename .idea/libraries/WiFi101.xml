@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="WiFi101">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Marlin-2.1.3-b3/buildroot/share/cmake/arduino-1.8.19/tools/WiFi101/tool/WiFi101.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

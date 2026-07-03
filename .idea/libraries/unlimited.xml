@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="unlimited">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Marlin-2.1.3-b3/buildroot/share/cmake/arduino-1.8.19/java/lib/security/policy/unlimited/US_export_policy.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Marlin-2.1.3-b3/buildroot/share/cmake/arduino-1.8.19/java/lib/security/policy/unlimited/local_policy.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
