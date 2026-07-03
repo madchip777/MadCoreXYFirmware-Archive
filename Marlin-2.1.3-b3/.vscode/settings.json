@@ -1,0 +1,8 @@
+{
+    "cmake.sourceDirectory": "/run/media/madchip/X10/GIT/MadCoreXYMarlin/Marlin-2.1.3-b3/buildroot/share/cmake"
+}{
+    "cmake.configureOnOpen": false,
+    "cmake.automaticReconfigure": false,
+    "cmake.ignoreCMakeListsMissing": true,
+    "C_Cpp.default.configurationProvider": "ms-vscode.cpptools"
+}

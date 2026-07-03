@@ -1,0 +1,2 @@
+ls /dev/serial/by-id/
+usb-Prusa_Research__prusa3d.com__Original_Prusa_i3_MK3____________________-if00
